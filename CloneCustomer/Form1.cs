@@ -20,10 +20,10 @@ namespace CloneCustomer
             this.Close();
         }
 
-        private List<IDisplayable> MakeCopiesForDisplay(ICloneable obj, int copies)
+        private CustomList<IDisplayable> MakeCopiesForDisplay(ICloneable obj, int copies)
         {
 
-            List<IDisplayable> list = new();
+            CustomList<IDisplayable> list = new();
 
             for (int i = 0; i < copies; i++)
             {
@@ -41,7 +41,7 @@ namespace CloneCustomer
             if (Int32.TryParse(txtCopies.Text, out number))
             {
                 CustomList<IDisplayable> list = new();
-                List<IDisplayable> objects = MakeCopiesForDisplay(customer, number);
+                CustomList<IDisplayable> objects = MakeCopiesForDisplay(customer, number);
 
                 foreach (IDisplayable o in objects)
                 {
