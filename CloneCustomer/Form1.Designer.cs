@@ -28,94 +28,94 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.lblCustomer = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
-            this.txtCopies = new System.Windows.Forms.TextBox();
-            this.btnClone = new System.Windows.Forms.Button();
-            this.lstCustomers = new System.Windows.Forms.ListBox();
-            this.btnExit = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            lblCustomer = new Label();
+            label1 = new Label();
+            txtCopies = new TextBox();
+            btnClone = new Button();
+            lstCustomers = new ListBox();
+            btnExit = new Button();
+            SuspendLayout();
             // 
             // lblCustomer
             // 
-            this.lblCustomer.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.lblCustomer.Location = new System.Drawing.Point(17, 14);
-            this.lblCustomer.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblCustomer.Name = "lblCustomer";
-            this.lblCustomer.Size = new System.Drawing.Size(297, 24);
-            this.lblCustomer.TabIndex = 0;
+            lblCustomer.BorderStyle = BorderStyle.Fixed3D;
+            lblCustomer.Location = new Point(19, 19);
+            lblCustomer.Margin = new Padding(2, 0, 2, 0);
+            lblCustomer.Name = "lblCustomer";
+            lblCustomer.Size = new Size(339, 32);
+            lblCustomer.TabIndex = 0;
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(32, 59);
-            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(46, 15);
-            this.label1.TabIndex = 1;
-            this.label1.Text = "Copies:";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            label1.AutoSize = true;
+            label1.Location = new Point(37, 79);
+            label1.Margin = new Padding(2, 0, 2, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(57, 20);
+            label1.TabIndex = 1;
+            label1.Text = "Copies:";
+            label1.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // txtCopies
             // 
-            this.txtCopies.Location = new System.Drawing.Point(94, 56);
-            this.txtCopies.Margin = new System.Windows.Forms.Padding(2);
-            this.txtCopies.Name = "txtCopies";
-            this.txtCopies.Size = new System.Drawing.Size(59, 23);
-            this.txtCopies.TabIndex = 2;
+            txtCopies.Location = new Point(107, 75);
+            txtCopies.Margin = new Padding(2, 3, 2, 3);
+            txtCopies.Name = "txtCopies";
+            txtCopies.Size = new Size(67, 27);
+            txtCopies.TabIndex = 2;
             // 
             // btnClone
             // 
-            this.btnClone.Location = new System.Drawing.Point(175, 56);
-            this.btnClone.Margin = new System.Windows.Forms.Padding(2);
-            this.btnClone.Name = "btnClone";
-            this.btnClone.Size = new System.Drawing.Size(75, 23);
-            this.btnClone.TabIndex = 3;
-            this.btnClone.Text = "Clone";
-            this.btnClone.UseVisualStyleBackColor = true;
+            btnClone.Location = new Point(200, 75);
+            btnClone.Margin = new Padding(2, 3, 2, 3);
+            btnClone.Name = "btnClone";
+            btnClone.Size = new Size(86, 31);
+            btnClone.TabIndex = 3;
+            btnClone.Text = "Clone";
+            btnClone.UseVisualStyleBackColor = true;
+            btnClone.Click += btnClone_Click;
             // 
             // lstCustomers
             // 
-            this.lstCustomers.FormattingEnabled = true;
-            this.lstCustomers.ItemHeight = 15;
-            this.lstCustomers.Location = new System.Drawing.Point(17, 97);
-            this.lstCustomers.Margin = new System.Windows.Forms.Padding(2);
-            this.lstCustomers.Name = "lstCustomers";
-            this.lstCustomers.Size = new System.Drawing.Size(297, 94);
-            this.lstCustomers.TabIndex = 4;
+            lstCustomers.FormattingEnabled = true;
+            lstCustomers.Location = new Point(19, 129);
+            lstCustomers.Margin = new Padding(2, 3, 2, 3);
+            lstCustomers.Name = "lstCustomers";
+            lstCustomers.Size = new Size(339, 124);
+            lstCustomers.TabIndex = 4;
             // 
             // btnExit
             // 
-            this.btnExit.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnExit.Location = new System.Drawing.Point(331, 168);
-            this.btnExit.Margin = new System.Windows.Forms.Padding(2);
-            this.btnExit.Name = "btnExit";
-            this.btnExit.Size = new System.Drawing.Size(75, 23);
-            this.btnExit.TabIndex = 5;
-            this.btnExit.Text = "E&xit";
-            this.btnExit.UseVisualStyleBackColor = true;
-            this.btnExit.Click += new System.EventHandler(this.btnExit_Click);
+            btnExit.DialogResult = DialogResult.Cancel;
+            btnExit.Location = new Point(378, 224);
+            btnExit.Margin = new Padding(2, 3, 2, 3);
+            btnExit.Name = "btnExit";
+            btnExit.Size = new Size(86, 31);
+            btnExit.TabIndex = 5;
+            btnExit.Text = "E&xit";
+            btnExit.UseVisualStyleBackColor = true;
+            btnExit.Click += btnExit_Click;
             // 
             // Form1
             // 
-            this.AcceptButton = this.btnClone;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.CancelButton = this.btnExit;
-            this.ClientSize = new System.Drawing.Size(424, 203);
-            this.Controls.Add(this.btnExit);
-            this.Controls.Add(this.lstCustomers);
-            this.Controls.Add(this.btnClone);
-            this.Controls.Add(this.txtCopies);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.lblCustomer);
-            this.Margin = new System.Windows.Forms.Padding(2);
-            this.Name = "Form1";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "Clone Customer";
-            this.Load += new System.EventHandler(this.Form1_Load);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AcceptButton = btnClone;
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            CancelButton = btnExit;
+            ClientSize = new Size(485, 271);
+            Controls.Add(btnExit);
+            Controls.Add(lstCustomers);
+            Controls.Add(btnClone);
+            Controls.Add(txtCopies);
+            Controls.Add(label1);
+            Controls.Add(lblCustomer);
+            Margin = new Padding(2, 3, 2, 3);
+            Name = "Form1";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Clone Customer";
+            Load += Form1_Load;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

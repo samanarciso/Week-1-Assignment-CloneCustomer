@@ -1,6 +1,6 @@
 ﻿namespace CloneCustomer
 {
-    public class Customer
+    public class Customer : IDisplayable, ICloneable
     {
         public Customer() { }
 
@@ -12,5 +12,7 @@
         public string Email { get; set; } = "";
 
         public string GetDisplayText() => $"{FirstName} {LastName}, {Email}";
+
+        public object Clone() => new Customer(FirstName, LastName, Email);
     }
 }
